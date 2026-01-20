@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Proyecto-Kaban</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Tabla Kanban</h1>
+        <div class="controls">
+    <input type="text" id="taskInput" placeholder="Escribe una nueva tarea...">
+    <button id="addBtn">Agregar +</button>
+</div>
+
+<div id="trash" class="trash-zone">
+    🗑️ Arrastra aquí para eliminar
+</div>
+            <div class="board">
+              
+        <!-- LIST 1 -->
+        <div class="list" id="list1">
+          <h2>Por hacer</h2>
+          <div class="card" draggable="true" id="card1">Limpiar</div>
+          <div class="card" draggable="true" id="card2">Comprar comida</div>
+        </div>
+
+        <!-- LIST 2 -->
+        <div class="list" id="list2">
+          <h2>En progreso</h2>
+          <div class="card" draggable="true" id="card3">Aprender codigo</div>
+        </div>
+
+        <!-- LIST 3 -->
+        <div class="list" id="list3">
+          <h2>Finalizado</h2>
+        </div>
+      </div>
+    </div>
+        
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
